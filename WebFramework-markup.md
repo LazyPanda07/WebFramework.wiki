@@ -21,4 +21,8 @@ Every executor must be described as follow:
 <pre>&lt;route&gt; - route for executor calling(must be inline)</pre>
 <pre>&lt;load-type&gt; - load type for executor(can be initialization or dynamic).
 If executor inherited from BaseStatelessExecutor it must be initialization, else dynamic(must be inline)</pre>
-
+<pre>&lt;init-param&gt; - start executor's parameters description</pre>
+<pre>&lt;param-name&gt; - name of parameter(must be inline)</pre>
+<pre>&lt;param-value&gt; - value of parameter(must be inline)</pre>
+<pre>&lt;/init-param&gt; - end executor's parameters description</pre>
+<pre>&lt;/executor&gt; - end executor description</pre>
