@@ -67,3 +67,38 @@ int main(int argc, char** argv)
 	return 0;
 }
 </pre>
+
+web_framework_settings.ini:
+[WebServer]
+# run in all ips
+ip = 0.0.0.0
+port = 80
+timeout = 0
+
+[WebFramework]
+# relative path to .xml from .exe
+settingsPath = web.xml
+# path to dll that contains executors or current .exe
+loadSource[] = current
+assetsPath = assets
+templatesPath = templates
+usingAssetsCache = true
+
+[Logging]
+usingLogging = true
+dateFormat = DMY
+addNewLineAfterLog = true
+
+web.xml:
+<?xml version="1.0" encoding="utf-8"?>
+<web-app>
+  <executor>
+    <executor-name>Test</executor-name>
+    <route>/</route>
+    <load-type>initialization</load-type>
+    <init-param>
+      <param-name>Message</param-name>
+      <param-value>Hello, user</param-value>
+    </init-param>
+  </executor>
+</web-app>
