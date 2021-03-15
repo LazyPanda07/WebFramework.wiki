@@ -1,12 +1,31 @@
-All executors must be described as follows:
+All executors must be described as follows: 
+```yaml
+{ 
+  "ExecutorName": { 
+    "route": "/urlRoute", 
+    "loadType": "initialization or dynamic", 
+    "initParameters": { 
+      "key": "value", 
+      "anotherKey": "anotherValue" 
+    } 
+  } 
+}
+```
 
+Example: 
+```yaml
 {
-  "ExecutorName": {
-    "route": "/urlRoute",
-    "loadType": "initialization or dynamic",
+  "Authorization": {
+    "route": "/authorization",
+    "loadType": "initialization"
+  },
+  "DynamicForm": {
+    "route": "/dynamic/form",
+    "loadType": "dynamic"
     "initParameters": {
-      "key": "value",
-      "anotherKey": "anotherValue"
+      "firstType": "authorization",
+      "secondType": "registration"
     }
   }
 }
+```
