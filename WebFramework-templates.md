@@ -26,4 +26,14 @@ All argument values splitted by comma.
 `$pathtoFile$` - path to file that replace function.  
 ## Return value
 File data.
+
+## Syntax
+`for(start, end, functionName, [optional]cycleStep);`
+## Parameters
+`start` - start index.  
+`end` - index after end.  
+`functionName` - name of standard function or newly registered function.  
+`cycleStep` - custom cycle step value [optional parameter](default value is 1)  
+## Return value
+Function execution result repeated (end - start) times(default)
   
