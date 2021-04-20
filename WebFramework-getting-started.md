@@ -18,7 +18,7 @@ private:
 public:
 	Test() = default;
 
-	void init(const framework::utility::XMLSettingsParser::ExecutorSettings& settings) override
+	void init(const framework::utility::JSONSettingsParser::ExecutorSettings& settings) override
 	{
 		helloMessage = settings.initParams.at("Message");
 	}
