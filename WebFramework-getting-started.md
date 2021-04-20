@@ -20,7 +20,7 @@ public:
 
 	void init(const framework::utility::JSONSettingsParser::ExecutorSettings& settings) override
 	{
-		helloMessage = settings.initParams.at("Message");
+		helloMessage = get<string>(settings.initParameters.data.at("Message"))
 	}
 
 	void doGet(framework::HTTPRequest&& request, framework::HTTPResponse& response) override
