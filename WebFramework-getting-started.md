@@ -68,7 +68,8 @@ int main(int argc, char** argv)
 }
 </pre>
 
-web_framework_settings.ini:
+# web_framework_settings.ini
+<pre>
 [WebServer]
 # run in all ips
 ip = 0.0.0.0
@@ -88,17 +89,16 @@ usingAssetsCache = true
 usingLogging = true
 dateFormat = DMY
 addNewLineAfterLog = true
-
-web.xml:
-<?xml version="1.0" encoding="utf-8"?>
-<web-app>
-  <executor>
-    <executor-name>Test</executor-name>
-    <route>/</route>
-    <load-type>initialization</load-type>
-    <init-param>
-      <param-name>Message</param-name>
-      <param-value>Hello, user</param-value>
-    </init-param>
-  </executor>
-</web-app>
+</pre>
+# web.json
+```yaml
+{
+  "Test": {
+      "route": "/",
+      "loadType": "initialization",
+      "initParameters": {
+          "Message": "Hello, user"
+      }
+  }
+}
+```
