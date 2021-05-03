@@ -1,18 +1,19 @@
 WebFramework uses this list of settings:
 
-in WebServer section:
+in WebServer object:
 1. ip(default: 0.0.0.0)
 2. port(default: 80)
-3. timeout(default: 0) //wait for connection (0 means infinite wait)
+3. timeout(default: 0) // wait for connection (0 means infinite wait)
 
-in WebFramework section:
-1. settingsPath(default: web.json) //contains executors description
-2. loadSource[](default: current) //array of executors sources(current process, dlls)
-3. assetsPath(default: assets) //path to folder with files for ResourceExecutor
-4. usingAssetsCache(default: true) //setting for ResourceExecutor(if ResourceExecutor load asset first time, it holds in cache)
-5. templatesPath(default: templates) //path to folder with templates for WebFrameworkDynamicPages
+in WebFramework object:
+1. settingsPath[](default: web.json) // contains executors description
+2. loadSource[](default: current) // array of executors sources(current process, dlls)
+3. assetsPath(default: assets) // path to folder with files for ResourceExecutor
+4. usingAssetsCache(default: true) // setting for ResourceExecutor(if ResourceExecutor load asset first time, it holds in cache)
+5. templatesPath(default: templates) // path to folder with templates for WebFrameworkDynamicPages
+6. webServerType(default: multithreaded) // Apache(multithreaded) or Nginx(thread pool) server model
 
-in Logging section:
-1. usingLogging(default: true) //initialize logging system
-2. dateFormat(default: DMY) //every log contains date information(DMY, MDY, YMD)
-3. addNewLineAfterLog(default: true) //if your log message already has endline symbol you can off this setting
+in Logging object:
+1. usingLogging(default: true) // initialize logging system
+2. dateFormat(default: DMY) // every log contains date information(DMY, MDY, YMD)
+3. addNewLineAfterLog(default: true) // if your log message already has endline symbol you can off this setting
