@@ -68,28 +68,39 @@ int main(int argc, char** argv)
 }
 </pre>
 
-# web_framework_settings.ini
-<pre>
-[WebServer]
-# run in all ips
-ip = 0.0.0.0
-port = 80
-timeout = 0
+# web_framework_settings.json
+```yaml
+{
+  "WebServer": {
+    "ip": "0.0.0.0",
+    "port": "80",
+    "timeout": 0
+  },
 
-[WebFramework]
-# relative path from .exe to .json
-settingsPath = web.json
-# path to dll that contains executors or current .exe
-loadSource[] = current
-assetsPath = assets
-templatesPath = templates
-usingAssetsCache = true
+  "WebFramework": {
+    "settingsPaths": [
+      "web.json"
+    ],
+    "loadSources": [
+      "current"
+    ],
+    "assetsPath": "assets",
+    "templatesPath": "templates",
+    "usingAssetsCache": true,
+    "webServerType": "multithreaded"
+  },
 
-[Logging]
-usingLogging = true
-dateFormat = DMY
-addNewLineAfterLog = true
-</pre>
+  "Logging": {
+    "usingLogging": true,
+    "dateFormat": "DMY",
+    "addNewLineAfterLog": true
+  },
+
+  "ThreadPoolServer": {
+    "threadCount": 0
+  }
+}
+```
 # web.json
 ```yaml
 {
