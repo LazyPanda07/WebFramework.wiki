@@ -17,3 +17,37 @@ in Logging object:
 1. usingLogging(default: true) // initialize logging system
 2. dateFormat(default: DMY) // every log contains date information(DMY, MDY, YMD)
 3. addNewLineAfterLog(default: true) // if your log message already has endline symbol you can off this setting
+
+# Example
+```yaml
+{
+  "WebServer": {
+    "ip": "0.0.0.0",
+    "port": "80",
+    "timeout": 0
+  },
+
+  "WebFramework": {
+    "settingsPaths": [
+      "web.json"
+    ],
+    "loadSources": [
+      "current"
+    ],
+    "assetsPath": "assets",
+    "templatesPath": "templates",
+    "usingAssetsCache": true,
+    "webServerType": "multithreaded"
+  },
+
+  "Logging": {
+    "usingLogging": true,
+    "dateFormat": "DMY",
+    "addNewLineAfterLog": true
+  },
+
+  "ThreadPoolServer": {
+    "threadCount": 0
+  }
+}
+```
