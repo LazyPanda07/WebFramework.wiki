@@ -87,7 +87,12 @@ int main(int argc, char** argv)
     "assetsPath": "assets",
     "templatesPath": "templates",
     "usingAssetsCache": true,
-    "webServerType": "multithreaded"
+    "webServerType": "threadPool",
+    "HTTPS": {
+      "useHTTPS": false,
+      "pathToCertificate": "certificates/cert.pem",
+      "pathToKey": "certificates/key.pem"
+    }
   },
 
   "Logging": {
