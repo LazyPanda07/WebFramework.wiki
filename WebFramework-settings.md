@@ -12,6 +12,10 @@ in WebFramework object:
 4. usingAssetsCache(default: true) // setting for ResourceExecutor(if ResourceExecutor load asset first time, it holds in cache)
 5. templatesPath(default: templates) // path to folder with templates for WebFrameworkDynamicPages
 6. webServerType(default: multithreaded) // Apache(multithreaded) or Nginx(thread pool) server model
+7. HTTPS object: 
+    * useHTTPS(default: false) // use or not HTTPS(works only for multithreaded webServerType)
+    * pathToCertificate // path to cert.pem
+    * pathToKey // path to key.pem
 
 in Logging object:
 1. usingLogging(default: true) // initialize logging system
@@ -37,7 +41,12 @@ in Logging object:
     "assetsPath": "assets",
     "templatesPath": "templates",
     "usingAssetsCache": true,
-    "webServerType": "multithreaded"
+    "webServerType": "threadPool",
+    "HTTPS": {
+      "useHTTPS": false,
+      "pathToCertificate": "certificates/cert.pem",
+      "pathToKey": "certificates/key.pem"
+    }
   },
 
   "Logging": {
