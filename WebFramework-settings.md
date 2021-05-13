@@ -13,7 +13,7 @@ in WebFramework object:
 5. templatesPath(default: templates) // path to folder with templates for WebFrameworkDynamicPages
 6. webServerType(default: multithreaded) // Apache(multithreaded) or Nginx(thread pool) server model
 7. HTTPS object: 
-    * useHTTPS(default: false) // use or not HTTPS(works only for multithreaded webServerType)
+    * useHTTPS(default: false) // use or not HTTPS
     * pathToCertificate // path to cert.pem
     * pathToKey // path to key.pem
 
