@@ -11,7 +11,7 @@ in WebFramework object:
 3. assetsPath(default: assets) // path to folder with files for ResourceExecutor
 4. usingAssetsCache(default: true) // setting for ResourceExecutor(if ResourceExecutor load asset first time, it holds in cache)
 5. templatesPath(default: templates) // path to folder with templates for WebFrameworkDynamicPages
-6. webServerType(default: multithreaded) // multiThreaded or threadPool server model
+6. webServerType(default: multiThreaded) // (multiThreaded, threadPool) multi threaded or thread pool server model
 7. HTTPS object: 
     * useHTTPS(default: false) // use or not HTTPS
     * pathToCertificate // path to cert.pem
@@ -23,7 +23,7 @@ in Logging object:
 3. addNewLineAfterLog(default: true) // if your log message already has endline symbol you can off this setting
 
 # Example
-```yaml
+```json
 {
   "WebServer": {
     "ip": "0.0.0.0",
@@ -33,7 +33,8 @@ in Logging object:
 
   "WebFramework": {
     "settingsPaths": [
-      "web.json"
+      "another.json",
+      "default.json"
     ],
     "loadSources": [
       "current"
@@ -41,7 +42,7 @@ in Logging object:
     "assetsPath": "assets",
     "templatesPath": "templates",
     "usingAssetsCache": true,
-    "webServerType": "threadPool",
+    "webServerType": "multiThreaded",
     "HTTPS": {
       "useHTTPS": false,
       "pathToCertificate": "certificates/cert.pem",
