@@ -1,9 +1,14 @@
+Parameters: 
+* route - URL
+* loadType - One of value(initialization, dynamic). initialization value works with pages without saving user data, dynamic works with all pages, but it created for each user.
+* initParameters - JSON structured data. Used in init method to initialize Executor before running.
+
 All executors must be described as follows: 
-```yaml
+```json
 { 
   "ExecutorName": { 
-    "route": "/urlRoute", 
-    "loadType": "initialization or dynamic", 
+    "route": "urlRoute", 
+    "loadType": "initialization", 
     "initParameters": { 
       "key": "value", 
       "anotherKey": "anotherValue" 
@@ -11,16 +16,15 @@ All executors must be described as follows:
   } 
 }
 ```
-
 Example: 
-```yaml
+```json
 {
   "Authorization": {
-    "route": "/authorization",
+    "route": "authorization",
     "loadType": "initialization"
   },
   "DynamicForm": {
-    "route": "/dynamic/form",
+    "route": "dynamic/form",
     "loadType": "dynamic"
     "initParameters": {
       "firstType": "authorization",
