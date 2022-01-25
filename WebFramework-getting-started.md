@@ -1,4 +1,4 @@
-```С++
+```C++
 #include <iostream>
 
 #include "WebFramework.h"
@@ -79,5 +79,65 @@ int main(int argc, char** argv)
 	}
 
 	return 0;
+}
+```
+# web_framework_settings.json
+```json
+{
+  "WebServer": {
+    "ip": "0.0.0.0",
+    "port": "80",
+    "timeout": 0
+  },
+
+  "WebFramework": {
+    "settingsPaths": [
+      "another.json",
+      "default.json"
+    ],
+    "loadSources": [
+      "current"
+    ],
+    "assetsPath": "assets",
+    "templatesPath": "templates",
+    "usingAssetsCache": true,
+    "webServerType": "multiThreaded",
+    "HTTPS": {
+      "useHTTPS": false,
+      "pathToCertificate": "certificates/cert.pem",
+      "pathToKey": "certificates/key.pem"
+    }
+  },
+
+  "Logging": {
+    "usingLogging": true,
+    "dateFormat": "DMY",
+    "addNewLineAfterLog": true
+  },
+
+  "ThreadPoolServer": {
+    "threadCount": 0
+  }
+}
+```
+# another.json
+```json
+{
+  "AnotherRoute": {
+    "route": "another",
+    "loadType": "dynamic"
+  }
+}
+```
+# default.json
+```json
+{
+  "DefaultRoute": {
+    "route": "",
+    "loadType": "initialization",
+    "initParameters": {
+      "message": "Hello user!"
+    }
+  }
 }
 ```
