@@ -1,4 +1,4 @@
-```
+```С++
 #include <iostream>
 
 #include "WebFramework.h"
