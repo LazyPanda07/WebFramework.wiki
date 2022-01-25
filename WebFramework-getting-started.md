@@ -141,3 +141,19 @@ int main(int argc, char** argv)
   }
 }
 ```
+# assets/index.wfdp
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Main Page</title>
+</head>
+<body>
+
+    {%
+        print($message$);
+    %}
+
+</body>
+</html>
+```
