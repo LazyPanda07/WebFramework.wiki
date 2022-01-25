@@ -11,7 +11,7 @@ in WebFramework object:
 3. assetsPath(default: assets) // path to folder with files for ResourceExecutor
 4. usingAssetsCache(default: true) // setting for ResourceExecutor(if ResourceExecutor load asset first time, it holds in cache)
 5. templatesPath(default: templates) // path to folder with templates for WebFrameworkDynamicPages
-6. webServerType(default: multithreaded) // Apache(multithreaded) or Nginx(thread pool) server model
+6. webServerType(default: multithreaded) // multiThreaded or threadPool server model
 7. HTTPS object: 
     * useHTTPS(default: false) // use or not HTTPS
     * pathToCertificate // path to cert.pem
