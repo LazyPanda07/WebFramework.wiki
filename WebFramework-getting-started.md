@@ -89,7 +89,6 @@ int main(int argc, char** argv)
     "port": "80",
     "timeout": 0
   },
-
   "WebFramework": {
     "settingsPaths": [
       "another.json",
@@ -100,7 +99,7 @@ int main(int argc, char** argv)
     ],
     "assetsPath": "assets",
     "templatesPath": "templates",
-    "usingAssetsCache": true,
+    "cachingSize": 0,
     "webServerType": "multiThreaded",
     "HTTPS": {
       "useHTTPS": false,
@@ -108,13 +107,11 @@ int main(int argc, char** argv)
       "pathToKey": "certificates/key.pem"
     }
   },
-
   "Logging": {
     "usingLogging": true,
     "dateFormat": "DMY",
     "addNewLineAfterLog": true
   },
-
   "ThreadPoolServer": {
     "threadCount": 0
   }
