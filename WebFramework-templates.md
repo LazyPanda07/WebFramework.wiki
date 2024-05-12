@@ -29,7 +29,7 @@ All argument values splitted by comma.
 ## Parameters
 `$pathtoFile$` - path to file that replace function.  
 ## Return value
-File data.
+File content.
 
 ## Syntax
 `for(start, end, functionName, [optional]cycleStep);`
