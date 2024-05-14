@@ -1,1 +1,0 @@
-You can generate documentation by your own. While you build WebFramework you can change to true one of values in generate_documentation.json to generate documentation for selected configuration build.
