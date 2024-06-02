@@ -1,0 +1,3 @@
+## Setup
+* Download [project template](https://github.com/LazyPanda07/SimpleServer/releases/download/Templates/Executors.zip) ```move``` to ```C:\Users\USER_NAME\Documents\Visual Studio {Version}\Templates\ProjectTemplates```
+* Download [items templates](https://github.com/LazyPanda07/SimpleServer/releases/download/Templates/Items.zip) ```unzip``` to ```C:\Users\USER_NAME\Documents\Visual Studio {Version}\Templates\ItemTemplates```
