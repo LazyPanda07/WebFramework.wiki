@@ -1,5 +1,5 @@
-## WebFramework code documentation
-[docs](https://lazypanda07.github.io/WebFramework/)
+## WebFramework reference
+[reference](https://lazypanda07.github.io/WebFramework/)
 
 ## Linux
 For using current executable as loadSource you need to add -rdynamic compiler option
