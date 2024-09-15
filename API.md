@@ -8,5 +8,5 @@
 
 ## C# (.NET 8.0)
 
-## Flutter (Windows, Linux, Android)
+## Flutter (Windows, Android)
 
