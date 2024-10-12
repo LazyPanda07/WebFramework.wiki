@@ -1,8 +1,42 @@
 # Available APIs
 
 ## C++
+### Installation
+#### Linux
+```bash
+curl -s --compressed "https://LazyPanda07.github.io/web_framework_ppa.git/KEY.gpg" | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/web_framework_ppa.gpg >/dev/null
+sudo curl -s --compressed -o /etc/apt/sources.list.d/web_framework.list "https://LazyPanda07.github.io/my_ppa/web_framework.list"
+sudo apt update
+```
+##### web-framework
+Package with shared libraries for running production web application
+
+##### web-framework-dev
+Package for development with public API
+
+##### web-framework-static-dev
+Package for development with static linking
+
+#### Windows
+Download [latest release](https://github.com/LazyPanda07/WebFramework/releases/latest)
 
 ## C
+### Installation
+#### Linux
+```bash
+curl -s --compressed "https://LazyPanda07.github.io/web_framework_ppa.git/KEY.gpg" | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/web_framework_ppa.gpg >/dev/null
+sudo curl -s --compressed -o /etc/apt/sources.list.d/web_framework.list "https://LazyPanda07.github.io/my_ppa/web_framework.list"
+sudo apt update
+```
+##### web-framework
+Package with shared libraries for running production web application
+
+##### web-framework-dev
+Package for development with public API
+
+#### Windows
+Download [latest release](https://github.com/LazyPanda07/WebFramework/releases/latest)
+
 
 ## Python
 ### Installation
