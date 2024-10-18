@@ -2,7 +2,7 @@
 1. Create shared C++ library with executors
 2. Setup your settings file(add executor name, route, load type)
 3. Add to your config.json to settingsPaths your settings file
-4. Launch application in your favorite language
+4. Launch application in your [favorite language](https://github.com/LazyPanda07/WebFramework/wiki/API#available-apis)
 
 
 ## WebFramework reference
