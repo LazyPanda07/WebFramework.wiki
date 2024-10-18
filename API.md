@@ -9,13 +9,13 @@ sudo curl -s --compressed -o /etc/apt/sources.list.d/web_framework.list "https:/
 sudo apt update
 ```
 ##### web-framework
-Package with shared libraries for running production web application
+_Package with shared libraries for running production web application_
 
 ##### web-framework-dev
-Package for development with public API
+_Package for development with public API_
 
 ##### web-framework-static-dev
-Package for development with static linking
+_Package for development with static linking_
 
 #### Windows
 Download [latest release](https://github.com/LazyPanda07/WebFramework/releases/latest)
@@ -29,10 +29,10 @@ sudo curl -s --compressed -o /etc/apt/sources.list.d/web_framework.list "https:/
 sudo apt update
 ```
 ##### web-framework
-Package with shared libraries for running production web application
+_Package with shared libraries for running production web application_
 
 ##### web-framework-dev
-Package for development with public API
+_Package for development with public API_
 
 #### Windows
 Download [latest release](https://github.com/LazyPanda07/WebFramework/releases/latest)
