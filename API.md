@@ -54,6 +54,7 @@ pip3 install web_framework_api
 Small guide for running first WebFramework [web application](https://github.com/LazyPanda07/WebFramework/tree/master/API/python_api#quick-start)
 
 ## C# (.NET 8.0)
+### Installation
 Install via [Nuget](https://www.nuget.org/packages/WebFrameworkCSharpAPI/)
 
 ### Sample
