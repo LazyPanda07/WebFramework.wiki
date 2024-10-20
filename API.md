@@ -4,7 +4,7 @@
 ### Installation
 #### Linux
 ```bash
-curl -s --compressed "https://LazyPanda07.github.io/web_framework_ppa.git/KEY.gpg" | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/web_framework_ppa.gpg >/dev/null
+curl -s --compressed "https://LazyPanda07.github.io/web_framework_ppa/KEY.gpg" | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/web_framework_ppa.gpg >/dev/null
 sudo curl -s --compressed -o /etc/apt/sources.list.d/web_framework.list "https://LazyPanda07.github.io/my_ppa/web_framework.list"
 sudo apt update
 ```
@@ -24,7 +24,7 @@ Download [latest release](https://github.com/LazyPanda07/WebFramework/releases/l
 ### Installation
 #### Linux
 ```bash
-curl -s --compressed "https://LazyPanda07.github.io/web_framework_ppa.git/KEY.gpg" | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/web_framework_ppa.gpg >/dev/null
+curl -s --compressed "https://LazyPanda07.github.io/web_framework_ppa/KEY.gpg" | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/web_framework_ppa.gpg >/dev/null
 sudo curl -s --compressed -o /etc/apt/sources.list.d/web_framework.list "https://LazyPanda07.github.io/my_ppa/web_framework.list"
 sudo apt update
 ```
