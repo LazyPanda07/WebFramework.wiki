@@ -34,4 +34,4 @@ Example:
 }
 ```
 
-Webframework also supports route parameters. You can describe route as follow "route": "init/{string:type}". Now your executor manage all routes with /init/any_text. You can access to any_text through request variable in doGet, doPost, doDelete, doPut, doPatch.
+Webframework also supports route parameters. You can describe route as follow "route": "init/{string:variableName}". Now your executor manage all routes with /init/any_text. You can access to any_text through request variable in doGet, doPost, doDelete, doPut, doPatch.
